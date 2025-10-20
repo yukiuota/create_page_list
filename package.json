@@ -1,0 +1,19 @@
+{
+    "name": "page-lists-crawler",
+    "version": "1.0.0",
+    "description": "Webサイトのページ一覧を作成するクローラーツール",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "keywords": [
+        "crawler",
+        "web-scraping",
+        "sitemap"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "jsdom": "^23.0.0"
+    }
+}
